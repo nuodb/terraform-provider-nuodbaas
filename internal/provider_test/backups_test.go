@@ -17,7 +17,6 @@ import (
 	. "github.com/nuodb/terraform-provider-nuodbaas/internal/provider/backup"
 	. "github.com/nuodb/terraform-provider-nuodbaas/internal/provider/backuppolicy"
 	"github.com/nuodb/terraform-provider-nuodbaas/openapi"
-	"k8s.io/utils/ptr"
 
 	"github.com/stretchr/testify/require"
 )
@@ -48,7 +47,7 @@ func newBackupPolicy() *BackupPolicyResourceModel {
 			Scope: orgName,
 		},
 		Retention: &openapi.RetentionModel{
-			Hourly: ptr.To(1),
+			Hourly: ptr(int32(1)),
 		},
 	}
 }
