@@ -46,6 +46,9 @@ func newBackupPolicy() *BackupPolicyResourceModel {
 		Selector: openapi.SelectorModel{
 			Scope: orgName,
 		},
+		Retention: &openapi.RetentionModel{
+			Hourly: ptr(int32(1)),
+		},
 	}
 }
 

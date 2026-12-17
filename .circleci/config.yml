@@ -73,7 +73,7 @@ jobs:
         description: |
           The version of the NuoDB Control Plane to test against.
         type: string
-        default: 2.12.2
+        default: 2.14.1
       executor-name:
         description: |
           The name of the executor.
@@ -177,13 +177,13 @@ workflows:
           context:
             - common-config
       - functional_tests:
-          name: Functional tests (KWOK, 2.10.0)
+          name: Functional tests (KWOK, 2.13.2)
           test-driver: kwok
-          nuodb-cp-version: 2.10.0
+          nuodb-cp-version: 2.13.2
       - functional_tests:
-          name: Functional tests (Minikube, 2.11.2)
+          name: Functional tests (Minikube, 2.13.2)
           test-driver: minikube
-          nuodb-cp-version: 2.11.2
+          nuodb-cp-version: 2.13.2
           context:
             - common-config
       - functional_tests:
